@@ -8,6 +8,7 @@ D2DHandle:
 * class D2DHandle: This class is used for defining and storing all the DirectX graphical objects. It has some [boost](https://www.boost.org/) code for scaling. 
 
 D2DUI: (All these use namespace D2DUI)
+* class Border: Defines the properties of a layout's border.
 * class RadioGroup: A container to group RadioButton objects. Controls which RadioButton is selected, automatically un-selecting the rest.
 * class ToggleGroup: A container to group ToggleButton objects. Controls which ToggleButton is selected, automatically un-selecting the rest.
 * enum WINDOW_STATES: It has the following states: NONE (to make std::vector states' size at least 1), ENABLED (neccesary to use WindowBase::setEnabled(bool) for most windows to work), EDITABLE (for TextBox-containing classes only), HOVERED, FOCUSED (for TextBox-containing classes only), PRESSED, CHECKED (for CheckBox only), SELECTED (for grouped windows like RadioButton, ToggleButton, and ListItem<T>), VISIBLE (for all windows).
@@ -51,7 +52,6 @@ The following classes/elements/features will be implemented in a future:
 
 * class SaveSlot/LoadSlot: public SlotBase: A slot for saving/loading data. It will be designed to be used in layouts. Will include a screenshot of the game, a header including the save number, the date of saving (also in-game date), the in-game location where you last saved, and a description for the saved game.
 * class GifView: public ImageView: A ImageView derivated object for showing gifs.
-* class VideoView: public ?: A window used to play videos. It will include a playback controller.
 * class TabLayout: public LayoutBase: A layout that contains windows and layouts in different tabs.
 * class TabContent: public LayoutBase: A layout used inside a TabLayout.
 * std::function<void(std::shared_ptr\<D2DHandle\>&)\> customDraw: A custom method for the user to implement, in case of wanting a special drawing for an individual object.
