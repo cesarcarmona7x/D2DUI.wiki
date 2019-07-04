@@ -21,6 +21,7 @@ D2DUI: (All these use namespace D2DUI)
   * class TextLabel: public WindowBase: Creates a static text. Doesn't have any state. By now, its caret measuring only works with fixed-width fonts.
   * class TextBox: public WindowBase: Creates a text box for typing. States can be ENABLED, EDITABLE, and FOCUSED.
   * class Button: public WindowBase: Creates a clickable button. States can be ENABLED, HOVERED, and PRESSED.
+    * class ArrowButton: public Button: Creates a button to use in Spinner and ComboBox objects.
   * class CheckBox: public WindowBase: Creates a check box with text. States can be ENABLED, HOVERED, PRESSED, and CHECKED.
   * class RadioButton: public WindowBase: Creates a radio button with text. Must be added to a RadioGroup to work, as its selection depends on the other buttons in such group. States can be ENABLED, HOVERED, PRESSED, and SELECTED.
   * class ToggleButton: public WindowBase: Creates a standard button. Must be added to a ToggleGroup to work, as its selection depends on the other buttons in such group. States can be ENABLED, HOVERED, PRESSED, and SELECTED.
