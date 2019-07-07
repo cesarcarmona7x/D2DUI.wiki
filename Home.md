@@ -59,7 +59,6 @@ The following classes/elements/features will be implemented in a future:
 * Cross-platform event listeners (for now, you'll have to implement your own).
 * Making ComboBox\<T\>'s TextBox to autocomplete.
 * Making newifstream more detailed.
-* Memory optimizations.
 * Ordering the WindowBase's protected functions to reduce file size, as well as the inherited variables.
 * OpenGL version (long-term).
 
