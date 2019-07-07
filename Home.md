@@ -64,4 +64,4 @@ The following classes/elements/features will be implemented in a future:
 
 This project does not include:
 
-* class GameSettings: Besides from 'bool fullscreen', 'int screenwidth', 'int screenheight', 'int winwidth', and 'int winheight', the rest of the settings are game-dependent.
+* class GameSettings: Besides from 'bool fullscreen', 'bool aspect43', 'int screenwidth', 'int screenheight', 'int winwidth', and 'int winheight', the rest of the settings are game-dependent.
