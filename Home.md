@@ -5,7 +5,7 @@ This project came out when I was searching a GUI tool for C++ to use in game pro
 The project includes the following classes/enums/elements:
 
 D2DHandle:
-* class D2DHandle: This class is used for defining and storing all the DirectX graphical objects. It has some [boost](https://www.boost.org/) code for scaling. 
+* class D2DHandle: This class is used for defining and storing all the DirectX graphical objects.
 
 D2DUI: (All these use namespace D2DUI)
 * class Border: Defines the properties of a layout's border.
@@ -55,7 +55,7 @@ The following classes/elements/features will be implemented in a future:
 * class TabLayout: public LayoutBase: A layout that contains windows and layouts in different tabs.
 * class TabContent: public LayoutBase: A layout used inside a TabLayout.
 * std::function<void(std::shared_ptr\<D2DHandle\>&)\> customDraw: A custom method for the user to implement, in case of wanting a special drawing for an individual object.
-* Correct the scaling to fit the window's height/width in fullscreen according to the aspect ratio of the screen (4:3 and 16:9 only).
+* Correct the scaling to fit the screen's height/width in fullscreen according to the aspect ratio of the screen (4:3 and 16:9 only). **✔**
 * Cross-platform event listeners (for now, you'll have to implement your own).
 * Making ComboBox\<T\>'s TextBox to autocomplete.
 * Making newifstream more detailed.
