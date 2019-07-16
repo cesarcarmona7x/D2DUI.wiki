@@ -51,7 +51,7 @@ D2DUI: (All these use namespace D2DUI)
 The following classes/elements/features will be implemented in a future:
 
 * class SaveSlot/LoadSlot: public SlotBase: A slot for saving/loading data. It will be designed to be used in layouts. Will include a screenshot of the game, a header including the save number, the date of saving (also in-game date), the in-game location where you last saved, and a description for the saved game.
-* class GifView: public ImageView: A ImageView derivated object for showing gifs.
+* class GifView: public ImageView: A ImageView derivated object for showing gifs. **✔**
 * class TabLayout: public LayoutBase: A layout that contains windows and layouts in different tabs.
 * class TabContent: public LayoutBase: A layout used inside a TabLayout.
 * std::function<void(std::shared_ptr\<D2DHandle\>&)\> customDraw: A custom method for the user to implement, in case of wanting a special drawing for an individual object.
