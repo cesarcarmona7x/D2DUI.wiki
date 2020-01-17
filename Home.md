@@ -51,16 +51,15 @@ D2DUI: (All these use namespace D2DUI)
 The following classes/elements/features will be implemented in a future:
 
 * class SaveSlot/LoadSlot: public SlotBase: A slot for saving/loading data. It will be designed to be used in layouts. Will include a screenshot of the game, a header including the save number, the date of saving (also in-game date), the in-game location where you last saved, and a description for the saved game.
-* class GifView: public ImageView: A ImageView derivated object for showing gifs. **✔**
+* class GifView: public ImageView: A ImageView derivated object for showing gifs. Includes a looping mode. **✔**
 * class TabLayout: public LayoutBase: A layout that contains windows and layouts in different tabs.
 * class TabContent: public LayoutBase: A layout used inside a TabLayout.
 * std::function<void(std::shared_ptr\<D2DHandle\>&)\> customDraw: A custom method for the user to implement, in case of wanting a special drawing for an individual object.
-* Correct the scaling to fit the screen's height/width in fullscreen according to the aspect ratio of the screen (4:3 and 16:9 only). **✔**
-* Cross-platform event listeners (for now, you'll have to implement your own).
+* Correct the scaling to fit the screen's height/width in fullscreen according to the aspect ratio of the screen (4:3 and 16:9 only). **✔** (Some bugs present)
+* Auto-activating event listeners (for now, you'll have to implement your own).
 * Making ComboBox\<T\>'s TextBox to autocomplete.
 * Making newifstream more detailed.
 * Ordering the WindowBase's protected functions to reduce file size, as well as the inherited variables. **✔**
-* OpenGL version (long-term).
 
 This project does not include:
 
