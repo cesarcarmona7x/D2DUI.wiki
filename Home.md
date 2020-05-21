@@ -54,9 +54,11 @@ The following classes/elements/features will be implemented in a future:
 * class GifView: public ImageView: A ImageView derivated object for showing gifs. Includes a looping mode. **✔**
 * class TabLayout: public LayoutBase: A layout that contains windows and layouts in different tabs.
 * class TabContent: public LayoutBase: A layout used inside a TabLayout.
+* void recreateResources(std::shared_ptr\<D2DHandle\>& d2d): A method to be called every time you change your application settings, so it recreates the Direct2D items at that time instead of every single frame (it used a lot of CPU).
 * std::function<void(std::shared_ptr\<D2DHandle\>&)\> customDraw: A custom method for the user to implement, in case of wanting a special drawing for an individual object.
-* Correct the scaling to fit the screen's height/width in full screen according to the aspect ratio of the screen (4:3 and 16:9 only). **✔** (Some bugs present while on windowed mode (see issues); full screen mode works fine)
+* Correct the scaling to fit the screen's height/width in full screen according to the aspect ratio of the screen (4:3 and 16:9 only). It has nothing to do with the removed resize method.
 * Auto-activating event listeners (for now, you'll have to implement your own).
+* A layer system to draw the items on the correct position (so you don't have to call draw and drawDropdown in the update function, for example, instead having the library handle it automatically).
 * Making ComboBox\<T\>'s TextBox to autocomplete.
 * Making newifstream more detailed.
 * Ordering the WindowBase's protected functions to reduce file size, as well as the inherited variables. **✔**
@@ -64,4 +66,4 @@ The following classes/elements/features will be implemented in a future:
 This project does/will not include:
 
 * class GameSettings: Besides from 'bool fullscreen', 'bool aspect43', 'int screenwidth', 'int screenheight', 'int winwidth', and 'int winheight', the rest of the settings are game-dependent.
-* OpenGL version (The idea was to make a PlayStation port, but then I discovered it uses a proprietary graphics API instead of OpenGL).
+* OpenGL version (The idea was to make a PlayStation port, but then I discovered it uses a proprietary graphics API instead of OpenGL). I also don't have a developer's license yet.
