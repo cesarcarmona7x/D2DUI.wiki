@@ -12,8 +12,8 @@ D2DUI: (All these use namespace D2DUI)
 * class RadioGroup: A container to group RadioButton objects. Controls which RadioButton is selected, automatically un-selecting the rest.
 * class ToggleGroup: A container to group ToggleButton objects. Controls which ToggleButton is selected, automatically un-selecting the rest.
 * enum WINDOW_STATES: It has the following states: NONE (to make std::vector states' size at least 1), ENABLED (neccesary to use WindowBase::setEnabled(bool) for most windows to work), EDITABLE (for TextBox-containing classes only), HOVERED, FOCUSED (for TextBox-containing classes only), PRESSED, CHECKED (for CheckBox only), SELECTED (for grouped windows like RadioButton, ToggleButton, and ListItem<T>), VISIBLE (for all windows).
-* class HorizontalConstants: Contains const-static integer values LEFT, CENTER_HORIZONTAL, and LEFT for horizontal text aligning.
-* class VerticalConstants: Contains const-static integer values TOP, CENTER_VERTICAL, and BOTTOM for vertical text aligning.
+* enum HorizontalConstants: Contains enum values LEFT, CENTER_HORIZONTAL, and LEFT for horizontal text aligning.
+* enum VerticalConstants: Contains enum values TOP, CENTER_VERTICAL, and BOTTOM for vertical text aligning.
 * class newifstream: A ListItem\<T\> member to store file info.
 * class ListItem\<T\>: An element for use in ListBase derived objects. Can use ENABLED, HOVERED, PRESSED, and SELECTED states. This code implements wchar_t* and newifstream as values of T.
 * class WindowBase: The base class for creating child windows. Its drawing can be updated by using a vector of WINDOW_STATES. Its derived windows use png images to display most elements, which must be stored in "Images\\UI\\[filename.png]".
