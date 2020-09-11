@@ -29,7 +29,29 @@ In your stdafx.h file, include the following files:
 
 `using namespace D2DUI;`
 
+
 Add std library headers as needed (I am not quite sure what can be omitted in my file, so I leave it to your choice).
 
+
 Initialize the windows as required (see the initialization page, coming soon). Then add them to the D2DUISystem class with the following syntax:
+
+
 `D2DUISystem::getInstance().addDrawToQueue(layer_number,name_object->drawing);`
+
+
+Finally, call the draw function from D2DUISystem (d2d refers to the item: std::shared_ptr<D2DHandle> d2d):
+
+
+`d2d->target->Clear(ColorF(ColorF::Black));`
+
+`d2d->target->BeginDraw();`
+
+`//Call draws that not require D2DUISystem or are drawn below it.`
+
+`D2DUISystem::getInstance().draw(d2d);`
+
+`//Call draws that not require D2DUISystem or are drawn above it.`
+
+`d2d->target->EndDraw();`
+
+`d2d->swapchain->Present(1,0);`
