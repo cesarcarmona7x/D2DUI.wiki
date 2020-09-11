@@ -40,7 +40,7 @@ Initialize the windows as required (see the initialization page, coming soon). T
 `D2DUISystem::getInstance().addDrawToQueue(layer_number,name_object->drawing);`
 
 
-Finally, call the draw function from D2DUISystem (d2d refers to the item: std::shared_ptr<D2DHandle> d2d):
+Finally, call the draw function from D2DUISystem (d2d refers to the item: std::shared_ptr\<D2DHandle\> d2d):
 
 
 `d2d->target->Clear(ColorF(ColorF::Black));`
