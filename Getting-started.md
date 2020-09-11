@@ -1,4 +1,5 @@
 In your stdafx.h file, include the following files:
+
 `#include <d2d1.h>`
 
 `#include <D2D1Helper.h>`
