@@ -47,11 +47,11 @@ Finally, call the draw function from D2DUISystem (d2d refers to the item: std::s
 
 `d2d->target->BeginDraw();`
 
-`//Call draws that not require D2DUISystem or are drawn below it.`
+`//Call draws that do not require D2DUISystem or are drawn below it.`
 
 `D2DUISystem::getInstance().draw(d2d);`
 
-`//Call draws that not require D2DUISystem or are drawn above it.`
+`//Call draws that do not require D2DUISystem or are drawn above it.`
 
 `d2d->target->EndDraw();`
 
