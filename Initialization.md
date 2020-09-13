@@ -1,3 +1,4 @@
+--This page is incomplete--
 The following page will show the minimum code you need to call from each component in order to make it work properly. Most classes require using pointers; I suggest using smart pointers in order to save lines spent on calling delete.
 
 TextLabel (we will be using a variable called std::shared_ptr<TextLabel> label):
