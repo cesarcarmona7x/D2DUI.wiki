@@ -39,6 +39,8 @@ Initialize the windows as required (see the initialization page, coming soon). T
 
 `D2DUISystem::getInstance().addDrawToQueue(layer_number,name_object->drawing);`
 
+Note: You only have to add the parent component to the draw queue. Nested windows will be drawn automatically, but if they are on a Layout, they are only drawn if they are visible before getting the recreateResources called.
+
 
 Finally, call the draw function from D2DUISystem (d2d refers to the item: std::shared_ptr\<D2DHandle\> d2d):
 
@@ -56,3 +58,7 @@ Finally, call the draw function from D2DUISystem (d2d refers to the item: std::s
 `d2d->target->EndDraw();`
 
 `d2d->swapchain->Present(1,0);`
+
+At the end of your application, don't forget to restore the swap chain fullscreen state to false:
+
+`d2d->swapchain->SetFullscreenState(false,NULL);`
